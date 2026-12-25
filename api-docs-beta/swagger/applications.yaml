@@ -218,7 +218,7 @@ definitions:
       - UPGRADING
   ApplicationSpotPolicy:
     type: string
-    description: "Application policy for using spot tier in public cloud\n `DEFAULT` - By default application infra services and workload master would run on on-demand instances and the application workload executor will run on spot instances. `WORKLOAD` - `WORKLOAD` will run all application workloads including workload master (driver) on spot instamces. `NONE` - `NONE` will run all application services on on-demand instances. `ALL` - `ALL` will run all application services on spot instances."
+    description: "Application policy for using spot tier in public cloud\n `DEFAULT` - By default application infra services and workload master would run on on-demand instances and the application workload executor will run on spot instances. `WORKLOAD` - `WORKLOAD` will run all application workloads including workload master (driver) on spot instances. `NONE` - `NONE` will run all application services on on-demand instances. `ALL` - `ALL` will run all application services on spot instances."
     enum:
       - DEFAULT
       - WORKLOAD
@@ -489,7 +489,7 @@ definitions:
         description: The name or CRN of the environment.
       application:
         type: string
-        description: The name or CRN of the pplication.
+        description: The name or CRN of the application.
   DescribeApplicationResponse:
     type: object
     description: Response object for the DescribeApplication method.
@@ -558,7 +558,7 @@ definitions:
         x-form-factors: public
       clusterCrn:
         type: string
-        description: The CRN of the cluster in which application should be created. If not specified, default environment cluster wil be used.
+        description: The CRN of the cluster in which application should be created. If not specified, default environment cluster will be used.
       tags:
         type: object
         description: Tags to add to the cloud provider resources created.

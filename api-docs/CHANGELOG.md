@@ -70,7 +70,7 @@ BACKWARD INCOMPATIBILITIES:
 * dw: Add property `trinoRestorePlans` to `restoreCluster` command.
 * dw: Add parameter `associatedConnectors` to `updateVw` command.
 * dw: Add properties `associatedConnectors` and `imageVersion` to `VwSummary` object.
-* imagecatalog: Add paramater `architecture` to `findDefaultImage` command.
+* imagecatalog: Add parameter `architecture` to `findDefaultImage` command.
 * opdb: Add new command `prepareUpgradeDatabase`.
 
 ## 0.9.159 (2026-04-29)
@@ -716,7 +716,7 @@ IMPROVEMENTS:
 * df: Add `cancel-delete-project`, `create-project`, `delete-project`, `describe-project`, `list-project-filter-options`, `list-projects`, and `update-project` commands.
 * dw: Deprecate `namespaceName` parameter from the `create-backup` command.
 * dw: Deprecate `hiveAuthenticationMode` parameter from the `create-vw`, and `update-vw` commands.
-* dw: Deprecate `hiveAuthenticationMode` paramter from the `VwSummary` object.
+* dw: Deprecate `hiveAuthenticationMode` parameter from the `VwSummary` object.
 
 
 ## 0.9.100 (2023-10-25)
@@ -778,7 +778,7 @@ IMPROVEMENTS:
 * dw: Add `userGroups`, and `adminGroups` fields to the `list-data-visualizations` and `describe-data-visualization` commands.
 
 BACKWARD INCOMPATIBILITIES:
-* dw: Remove `privateSubnetIds` and `publicSubnetIds` fields from the `awsOptions` paramter for the `create-cluster` command.
+* dw: Remove `privateSubnetIds` and `publicSubnetIds` fields from the `awsOptions` parameter for the `create-cluster` command.
 
 ## 0.9.96 (2023-08-30)
 
@@ -956,7 +956,7 @@ IMPROVEMENTS:
 
 BACKWARD INCOMPATIBILITIES:
 
-* datahub: Change paramater `loadBasdePolicy` to `loadBasedPolicy` auto scale command responses.
+* datahub: Change parameter `loadBasdePolicy` to `loadBasedPolicy` auto scale command responses.
 
 
 ## 0.9.81 (2023-02-22)
@@ -1186,7 +1186,7 @@ IMPROVEMENTS:
 * iam: Add `enableScim` and `scimUrl` parameters to `create-saml-provider`, `list-saml-providers`, `describe-saml-provider` and `update-saml-provider` commands.
 * imagecatalog: Make `provider` and `imageType` parameters required for `find-default-image` command.
 * opdb: Add `describe-upgrade-database` and `upgrade-database` commands.
-* replicationmanager: Add `mapReduceService` and `logPath` paramters to `create-policy` and `create-hbase-policy` commands.
+* replicationmanager: Add `mapReduceService` and `logPath` parameters to `create-policy` and `create-hbase-policy` commands.
 * replicationmanager: Add `sourceClusterCrn` and `targetClsterCrn` parameters to `list-policies` command.
 
 
