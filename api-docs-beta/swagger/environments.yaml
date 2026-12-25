@@ -22,7 +22,7 @@ paths:
   /api/v1/environments2/getCredentialPrerequisites:
     post:
       summary: This API provides the credential prerequisites for the given cloud provider.
-      description: Provides the the credential prerequisites for the given cloud provider.
+      description: Provides the credential prerequisites for the given cloud provider.
       operationId: getCredentialPrerequisites
       x-mutating: false
       parameters:
@@ -43,7 +43,7 @@ paths:
   /api/v1/environments2/getGovCloudCredentialPrerequisites:
     post:
       summary: This API provides the credential prerequisites for GovCloud for the enabled providers.
-      description: Provides the the credential prerequisites for GovCloud for the enabled providers.
+      description: Provides the credential prerequisites for GovCloud for the enabled providers.
       operationId: getGovCloudCredentialPrerequisites
       x-mutating: false
       parameters:
@@ -169,7 +169,7 @@ paths:
             $ref: '#/definitions/Error'
   /api/v1/environments2/createAWSCredential:
     post:
-      summary: Creates a new AWS credential that can be attatched to an environment. The credential is used for authorization to provision resources such as compute instances within your cloud provider account.
+      summary: Creates a new AWS credential that can be attached to an environment. The credential is used for authorization to provision resources such as compute instances within your cloud provider account.
       description: Creates a new AWS credential.
       operationId: createAWSCredential
       x-mutating: true
@@ -190,7 +190,7 @@ paths:
             $ref: '#/definitions/Error'
   /api/v1/environments2/createAWSGovCloudCredential:
     post:
-      summary: Creates a new AWS credential for GovCloud that can be attatched to an environment. The credential is used for authorization to provision resources such as compute instances within your cloud provider account.
+      summary: Creates a new AWS credential for GovCloud that can be attached to an environment. The credential is used for authorization to provision resources such as compute instances within your cloud provider account.
       description: Creates a new AWS credential for GovCloud.
       operationId: createAWSGovCloudCredential
       x-mutating: true
@@ -274,7 +274,7 @@ paths:
             $ref: '#/definitions/Error'
   /api/v1/environments2/createGCPCredential:
     post:
-      summary: Creates a new GCP credential that can be attatched to an environment. The credential is used for authorization to provision resources such as compute instances within your cloud provider account.
+      summary: Creates a new GCP credential that can be attached to an environment. The credential is used for authorization to provision resources such as compute instances within your cloud provider account.
       description: Creates a new GCP credential.
       operationId: createGCPCredential
       x-mutating: true
@@ -739,8 +739,8 @@ paths:
             $ref: '#/definitions/Error'
   /api/v1/environments2/getAutomatedSyncEnvironmentStatus:
     post:
-      summary: Gets the the automated sync status for the environment.
-      description: Gets the the automated sync status for the environment.
+      summary: Gets the automated sync status for the environment.
+      description: Gets the automated sync status for the environment.
       operationId: getAutomatedSyncEnvironmentStatus
       x-entitlement: WORKLOAD_IAM_SYNC
       x-mutating: false
@@ -1125,7 +1125,7 @@ paths:
             $ref: '#/definitions/Error'
   /api/v1/environments2/createProxyConfig:
     post:
-      summary: Creates a new proxy config that can be attatched to an environment.
+      summary: Creates a new proxy config that can be attached to an environment.
       description: Creates a new proxy config.
       operationId: createProxyConfig
       x-mutating: true
@@ -1422,7 +1422,7 @@ paths:
   /api/v1/environments2/getAuditCredentialPrerequisites:
     post:
       summary: This API provides the audit credential prerequisites for the given cloud provider.
-      description: Provides the the audit credential prerequisites for the given cloud provider.
+      description: Provides the audit credential prerequisites for the given cloud provider.
       operationId: getAuditCredentialPrerequisites
       x-mutating: false
       parameters:
@@ -1443,7 +1443,7 @@ paths:
   /api/v1/environments2/getGovCloudAuditCredentialPrerequisites:
     post:
       summary: This API provides the audit credential prerequisites for GovCloud for the enabled providers.
-      description: Provides the the audit credential prerequisites for GovCloud for the enabled providers.
+      description: Provides the audit credential prerequisites for GovCloud for the enabled providers.
       operationId: getGovCloudAuditCredentialPrerequisites
       x-mutating: false
       parameters:
@@ -5572,7 +5572,7 @@ definitions:
         description: The detail of the error. Omitted if status is not FAILED.
   SyncOperationDetails:
     type: object
-    description: Details object of the sync operation for success or falure.
+    description: Details object of the sync operation for success or failure.
     required:
       - environmentCrn
     properties:
@@ -5601,7 +5601,7 @@ definitions:
       - USER_SYNC
   RepairOperationDetails:
     type: object
-    description: Details object of the repair operation for success or falure.
+    description: Details object of the repair operation for success or failure.
     required:
       - environmentCrn
     properties:
@@ -5967,7 +5967,7 @@ definitions:
     properties:
       operationId:
         type: string
-        description: Operation ID of the request for this operation. This ID can be used for geting status on the operation.
+        description: Operation ID of the request for this operation. This ID can be used for getting status on the operation.
       status:
         description: Status of this operation.
         $ref: '#/definitions/RepairStatus'
@@ -5983,7 +5983,7 @@ definitions:
           $ref: '#/definitions/RepairOperationDetails'
       error:
         type: string
-        description: If there is any error associated. The error will be populated on any error and it may be populated when the operation failure details are empty. The error will typically contain the high level information such as the assocated repair failure phase.
+        description: If there is any error associated. The error will be populated on any error and it may be populated when the operation failure details are empty. The error will typically contain the high level information such as the associated repair failure phase.
       startDate:
         type: string
         format: date-time
@@ -6020,7 +6020,7 @@ definitions:
           $ref: '#/definitions/RepairOperationDetails'
       error:
         type: string
-        description: If there is any error associated. The error will be populated on any error and it may be populated when the operation failure details are empty. The error will typically contain the high level information such as the assocated repair failure phase.
+        description: If there is any error associated. The error will be populated on any error and it may be populated when the operation failure details are empty. The error will typically contain the high level information such as the associated repair failure phase.
       startDate:
         type: string
         format: date-time
@@ -6053,7 +6053,7 @@ definitions:
         description: Full backup location on the cloud storage. This backup was created during the provisioning of the instance. By default, no additional full backups are created for a single instance.
       dataBackupStorageLocation:
         type: string
-        description: Data/hourly backup location on the cloud storage. These are created in every hour. Usually the lastest one is required, so there won't be any data loss.
+        description: Data/hourly backup location on the cloud storage. These are created in every hour. Usually the latest one is required, so there won't be any data loss.
   RebuildFreeipaResponse:
     type: object
     description: Response object for a FreeIPA rebuild request.
@@ -6075,7 +6075,7 @@ definitions:
         description: Full backup location on the cloud storage. This backup was created during the provisioning of the instance. By default, no additional full backups are created for a single instance.
       dataBackupStorageLocation:
         type: string
-        description: Data/hourly backup location on the cloud storage. These are created in every hour. Usually the lastest one is required, so there won't be any data loss.
+        description: Data/hourly backup location on the cloud storage. These are created in every hour. Usually the latest one is required, so there won't be any data loss.
   AWSFreeIpaCreationRequest:
     description: Request object for creating FreeIPA in the environment.
     type: object
@@ -6547,7 +6547,7 @@ definitions:
         type: array
         items:
           type: string
-        description: List of attributes to query settings for. Non-existant settings will be ignored.
+        description: List of attributes to query settings for. Non-existent settings will be ignored.
       environmentName:
         type: string
         description: The name or CRN of the environment. Empty to get system wide settings.
@@ -7760,7 +7760,7 @@ definitions:
       - TIMEDOUT
   OperationDetails:
     type: object
-    description: Details object of the operation for success or falure.
+    description: Details object of the operation for success or failure.
     required:
       - environmentCrn
     properties:
